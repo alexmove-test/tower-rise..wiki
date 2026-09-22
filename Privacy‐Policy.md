@@ -1,5 +1,3 @@
-# Privacy Policy
-
 **Last updated:** September 22, 2026
 
 This Privacy Policy describes how **Tower Rise** (“the App”, “we”, “us”, or “our”) collects, uses, and shares information when you use our mobile game on Android (and other platforms where the App may be made available).
